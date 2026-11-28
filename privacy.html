@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Janosch Schäfer</title>
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root { --bg: #ffffff; --fg: #222; --muted: #8a8a8a; --accent: #0057d9; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --fg: #d6dde6; --muted: #6e7781; --accent: #79b8ff; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--bg); color: var(--fg);
+    font: 15px/1.7 ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    padding: 0 16px;
+  }
+  main { max-width: 620px; margin: 0 auto; padding: 14vh 0 80px; }
+  p { margin: 0 0 20px; max-width: 64ch; }
+  .muted { color: var(--muted); }
+  .prompt { margin-bottom: 28px; }
+  h1 { font-size: inherit; font-weight: 700; margin: 0 0 20px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { margin-top: 48px; font-size: 12px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="prompt muted">$ cat privacy.txt</p>
+  <h1>Privacy</h1>
+  <p>This is a personal page. The person responsible for it is
+    Janosch Schäfer, reachable at <a href="mailto:hello@janosch-schaefer.de">hello@janosch-schaefer.de</a>.</p>
+  <p>This site sets no cookies, runs no analytics or tracking, and
+    loads nothing from third parties. Fonts come from your own system.</p>
+  <p>The site is hosted on GitHub Pages by GitHub, Inc. (USA). GitHub
+    logs visitors' IP addresses to keep the service secure and running
+    (legitimate interest, Art. 6(1)(f) GDPR). See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy
+    statement</a>.</p>
+  <p>If you email me, I use your address and message only to reply.</p>
+  <p>You have the right to access, correct or delete your personal data,
+    and to lodge a complaint with a data protection authority
+    (Art. 15–17 and 77 GDPR).</p>
+  <footer><a href="/">← back</a></footer>
+</main>
+</body>
+</html>
